@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: remotex-server
+    runtime: docker
+    dockerfilePath: ./server/Dockerfile
+    dockerContext: ./server
+    plan: free
+    healthCheckPath: /health
